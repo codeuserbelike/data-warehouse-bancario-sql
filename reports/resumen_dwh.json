@@ -1,0 +1,395 @@
+{
+  "metadata": {
+    "banco": "Banco Caribe Digital (datos 100 % sintéticos)",
+    "modelo": "Kimball Star Schema + SCD Tipo 2",
+    "generated_at_utc": "2026-12-17T11:40:20Z",
+    "clientes_unicos": 2100,
+    "versiones_dim_customer_scd2": 2595,
+    "versiones_historicas_expiradas": 495,
+    "transacciones_totales": 15000,
+    "transacciones_aprobadas": 14080,
+    "monto_aprobado_total_cop": 10221935323.31,
+    "comisiones_totales_cop": 71314401.06,
+    "monto_reasignado_as_is_cop": 594801684.13,
+    "monto_reasignado_as_is_pct": 5.82
+  },
+  "idempotency_check": {
+    "tested_batch_date": "2026-03-02",
+    "status": "SKIPPED_IDEMPOTENT",
+    "skipped": true,
+    "counts_before": {
+      "dim_customer_scd2_total": 2595,
+      "dim_customer_scd2_current": 2100,
+      "dim_customer_scd2_historical": 495,
+      "fact_transactions": 15000,
+      "etl_batch_audit": 3
+    },
+    "counts_after": {
+      "dim_customer_scd2_total": 2595,
+      "dim_customer_scd2_current": 2100,
+      "dim_customer_scd2_historical": 495,
+      "fact_transactions": 15000,
+      "etl_batch_audit": 3
+    },
+    "passed": true
+  },
+  "auditoria_lotes_etl": [
+    {
+      "etl_batch_id": 1,
+      "batch_date": "2026-03-01",
+      "status": "SUCCESS",
+      "customers_processed": 2000,
+      "scd2_new_customers": 2000,
+      "scd2_new_versions": 0,
+      "scd2_expired_versions": 0,
+      "scd2_unchanged": 0,
+      "rows_inserted": 5000,
+      "duration_ms": 169,
+      "clientes_unicos_acum": 2000,
+      "versiones_scd2_acum": 2000,
+      "transacciones_acum": 5000
+    },
+    {
+      "etl_batch_id": 2,
+      "batch_date": "2026-03-02",
+      "status": "SUCCESS",
+      "customers_processed": 2045,
+      "scd2_new_customers": 45,
+      "scd2_new_versions": 253,
+      "scd2_expired_versions": 253,
+      "scd2_unchanged": 1747,
+      "rows_inserted": 5000,
+      "duration_ms": 160,
+      "clientes_unicos_acum": 2045,
+      "versiones_scd2_acum": 2298,
+      "transacciones_acum": 10000
+    },
+    {
+      "etl_batch_id": 3,
+      "batch_date": "2026-03-03",
+      "status": "SUCCESS",
+      "customers_processed": 2100,
+      "scd2_new_customers": 55,
+      "scd2_new_versions": 242,
+      "scd2_expired_versions": 242,
+      "scd2_unchanged": 1803,
+      "rows_inserted": 5000,
+      "duration_ms": 162,
+      "clientes_unicos_acum": 2100,
+      "versiones_scd2_acum": 2595,
+      "transacciones_acum": 15000
+    }
+  ],
+  "as_was_vs_as_is_segmento": [
+    {
+      "segment": "Estándar",
+      "tx_as_was": 7591,
+      "tx_as_is": 6085,
+      "diferencia_tx": -1506,
+      "monto_as_was": 1801464832.03,
+      "monto_as_is": 1353895834.25,
+      "diferencia_monto_cop": -447568997.78,
+      "diferencia_monto_pct": -24.84,
+      "comisiones_as_was": 12359920.24,
+      "comisiones_as_is": 9341337.68,
+      "diferencia_comisiones_cop": -3018582.56
+    },
+    {
+      "segment": "Preferencial",
+      "tx_as_was": 4559,
+      "tx_as_is": 5394,
+      "diferencia_tx": 835,
+      "monto_as_was": 3926189669.1,
+      "monto_as_is": 3778956982.75,
+      "diferencia_monto_cop": -147232686.35,
+      "diferencia_monto_pct": -3.75,
+      "comisiones_as_was": 27753029.78,
+      "comisiones_as_is": 26723881.49,
+      "diferencia_comisiones_cop": -1029148.29
+    },
+    {
+      "segment": "VIP",
+      "tx_as_was": 1930,
+      "tx_as_is": 2601,
+      "diferencia_tx": 671,
+      "monto_as_was": 4494280822.18,
+      "monto_as_is": 5089082506.31,
+      "diferencia_monto_cop": 594801684.13,
+      "diferencia_monto_pct": 13.23,
+      "comisiones_as_was": 31201451.04,
+      "comisiones_as_is": 35249181.89,
+      "diferencia_comisiones_cop": 4047730.85
+    }
+  ],
+  "as_was_vs_as_is_por_dia": [
+    {
+      "tx_date": "2026-03-01",
+      "segment": "Estándar",
+      "monto_as_was": 750391248.81,
+      "monto_as_is": 451510337.46,
+      "diferencia_monto_cop": -298880911.35,
+      "comisiones_as_was": 5141219.02,
+      "comisiones_as_is": 3177682.44
+    },
+    {
+      "tx_date": "2026-03-01",
+      "segment": "Preferencial",
+      "monto_as_was": 1024577139.66,
+      "monto_as_is": 981314842.06,
+      "diferencia_monto_cop": -43262297.6,
+      "comisiones_as_was": 7681538.17,
+      "comisiones_as_is": 7103810.51
+    },
+    {
+      "tx_date": "2026-03-01",
+      "segment": "VIP",
+      "monto_as_was": 904977581.28,
+      "monto_as_is": 1247120790.23,
+      "diferencia_monto_cop": 342143208.95,
+      "comisiones_as_was": 6187159.57,
+      "comisiones_as_is": 8728423.81
+    },
+    {
+      "tx_date": "2026-03-02",
+      "segment": "Estándar",
+      "monto_as_was": 597929064.93,
+      "monto_as_is": 449240978.5,
+      "diferencia_monto_cop": -148688086.43,
+      "comisiones_as_was": 4087873.55,
+      "comisiones_as_is": 3032827.57
+    },
+    {
+      "tx_date": "2026-03-02",
+      "segment": "Preferencial",
+      "monto_as_was": 1348915119.88,
+      "monto_as_is": 1244944731.13,
+      "diferencia_monto_cop": -103970388.75,
+      "comisiones_as_was": 9412087.83,
+      "comisiones_as_is": 8960667.2
+    },
+    {
+      "tx_date": "2026-03-02",
+      "segment": "VIP",
+      "monto_as_was": 1480678237.39,
+      "monto_as_is": 1733336712.57,
+      "diferencia_monto_cop": 252658475.18,
+      "comisiones_as_was": 10280742.13,
+      "comisiones_as_is": 11787208.74
+    },
+    {
+      "tx_date": "2026-03-03",
+      "segment": "Estándar",
+      "monto_as_was": 453144518.29,
+      "monto_as_is": 453144518.29,
+      "diferencia_monto_cop": 0.0,
+      "comisiones_as_was": 3130827.67,
+      "comisiones_as_is": 3130827.67
+    },
+    {
+      "tx_date": "2026-03-03",
+      "segment": "Preferencial",
+      "monto_as_was": 1552697409.56,
+      "monto_as_is": 1552697409.56,
+      "diferencia_monto_cop": 0.0,
+      "comisiones_as_was": 10659403.78,
+      "comisiones_as_is": 10659403.78
+    },
+    {
+      "tx_date": "2026-03-03",
+      "segment": "VIP",
+      "monto_as_was": 2108625003.51,
+      "monto_as_is": 2108625003.51,
+      "diferencia_monto_cop": 0.0,
+      "comisiones_as_was": 14733549.34,
+      "comisiones_as_is": 14733549.34
+    }
+  ],
+  "matriz_migracion_segmentos": [
+    {
+      "segmento_anterior": "Estándar",
+      "segmento_nuevo": "Preferencial",
+      "total_migraciones": 250
+    },
+    {
+      "segmento_anterior": "Preferencial",
+      "segmento_nuevo": "VIP",
+      "total_migraciones": 108
+    },
+    {
+      "segmento_anterior": "Preferencial",
+      "segmento_nuevo": "Estándar",
+      "total_migraciones": 14
+    },
+    {
+      "segmento_anterior": "VIP",
+      "segmento_nuevo": "Preferencial",
+      "total_migraciones": 10
+    }
+  ],
+  "cambios_por_atributo_scd2": {
+    "total_versiones_por_cambio": 495,
+    "cambios_segmento": 382,
+    "cambios_ciudad": 68,
+    "cambios_riesgo": 54
+  },
+  "distribucion_versiones_clientes": [
+    {
+      "num_versiones": 1,
+      "total_clientes": 1638
+    },
+    {
+      "num_versiones": 2,
+      "total_clientes": 429
+    },
+    {
+      "num_versiones": 3,
+      "total_clientes": 33
+    }
+  ],
+  "resumen_productos_canales": [
+    {
+      "product_name": "Tarjeta de Crédito",
+      "product_category": "Medios de Pago",
+      "channel_group": "Digital",
+      "transacciones_aprobadas": 2550,
+      "monto_aprobado_cop": 1868198668.27,
+      "ingresos_comisiones_cop": 26154781.55
+    },
+    {
+      "product_name": "Tarjeta Débito",
+      "product_category": "Medios de Pago",
+      "channel_group": "Digital",
+      "transacciones_aprobadas": 2363,
+      "monto_aprobado_cop": 1685152930.15,
+      "ingresos_comisiones_cop": 7583188.15
+    },
+    {
+      "product_name": "Cuenta de Ahorros",
+      "product_category": "Captación",
+      "channel_group": "Digital",
+      "transacciones_aprobadas": 2173,
+      "monto_aprobado_cop": 1613902099.34,
+      "ingresos_comisiones_cop": 2420853.22
+    },
+    {
+      "product_name": "Transferencia Interbancaria",
+      "product_category": "Servicios",
+      "channel_group": "Digital",
+      "transacciones_aprobadas": 1499,
+      "monto_aprobado_cop": 1071975005.79,
+      "ingresos_comisiones_cop": 3751912.38
+    },
+    {
+      "product_name": "Pago de Servicios Públicos",
+      "product_category": "Servicios",
+      "channel_group": "Digital",
+      "transacciones_aprobadas": 1194,
+      "monto_aprobado_cop": 864660871.75,
+      "ingresos_comisiones_cop": 2161652.04
+    },
+    {
+      "product_name": "Crédito Libre Inversión",
+      "product_category": "Crédito",
+      "channel_group": "Digital",
+      "transacciones_aprobadas": 914,
+      "monto_aprobado_cop": 681122798.07,
+      "ingresos_comisiones_cop": 12260210.29
+    },
+    {
+      "product_name": "Tarjeta Débito",
+      "product_category": "Medios de Pago",
+      "channel_group": "Presencial",
+      "transacciones_aprobadas": 383,
+      "monto_aprobado_cop": 299124547.4,
+      "ingresos_comisiones_cop": 1346060.42
+    },
+    {
+      "product_name": "Tarjeta de Crédito",
+      "product_category": "Medios de Pago",
+      "channel_group": "Autoservicio",
+      "transacciones_aprobadas": 369,
+      "monto_aprobado_cop": 295707715.84,
+      "ingresos_comisiones_cop": 4139907.93
+    },
+    {
+      "product_name": "Tarjeta de Crédito",
+      "product_category": "Medios de Pago",
+      "channel_group": "Presencial",
+      "transacciones_aprobadas": 398,
+      "monto_aprobado_cop": 285286865.35,
+      "ingresos_comisiones_cop": 3994016.1
+    },
+    {
+      "product_name": "Tarjeta Débito",
+      "product_category": "Medios de Pago",
+      "channel_group": "Autoservicio",
+      "transacciones_aprobadas": 365,
+      "monto_aprobado_cop": 268921674.99,
+      "ingresos_comisiones_cop": 1210147.53
+    },
+    {
+      "product_name": "Cuenta de Ahorros",
+      "product_category": "Captación",
+      "channel_group": "Presencial",
+      "transacciones_aprobadas": 376,
+      "monto_aprobado_cop": 250806226.62,
+      "ingresos_comisiones_cop": 376209.46
+    },
+    {
+      "product_name": "Cuenta de Ahorros",
+      "product_category": "Captación",
+      "channel_group": "Autoservicio",
+      "transacciones_aprobadas": 299,
+      "monto_aprobado_cop": 218536890.83,
+      "ingresos_comisiones_cop": 327805.42
+    },
+    {
+      "product_name": "Transferencia Interbancaria",
+      "product_category": "Servicios",
+      "channel_group": "Presencial",
+      "transacciones_aprobadas": 282,
+      "monto_aprobado_cop": 205804579.02,
+      "ingresos_comisiones_cop": 720316.03
+    },
+    {
+      "product_name": "Transferencia Interbancaria",
+      "product_category": "Servicios",
+      "channel_group": "Autoservicio",
+      "transacciones_aprobadas": 250,
+      "monto_aprobado_cop": 164525588.26,
+      "ingresos_comisiones_cop": 575839.6
+    },
+    {
+      "product_name": "Pago de Servicios Públicos",
+      "product_category": "Servicios",
+      "channel_group": "Presencial",
+      "transacciones_aprobadas": 203,
+      "monto_aprobado_cop": 126932471.29,
+      "ingresos_comisiones_cop": 317331.19
+    },
+    {
+      "product_name": "Crédito Libre Inversión",
+      "product_category": "Crédito",
+      "channel_group": "Presencial",
+      "transacciones_aprobadas": 150,
+      "monto_aprobado_cop": 124003244.92,
+      "ingresos_comisiones_cop": 2232058.43
+    },
+    {
+      "product_name": "Pago de Servicios Públicos",
+      "product_category": "Servicios",
+      "channel_group": "Autoservicio",
+      "transacciones_aprobadas": 185,
+      "monto_aprobado_cop": 116697119.0,
+      "ingresos_comisiones_cop": 291742.8
+    },
+    {
+      "product_name": "Crédito Libre Inversión",
+      "product_category": "Crédito",
+      "channel_group": "Autoservicio",
+      "transacciones_aprobadas": 127,
+      "monto_aprobado_cop": 80576026.42,
+      "ingresos_comisiones_cop": 1450368.52
+    }
+  ]
+}
